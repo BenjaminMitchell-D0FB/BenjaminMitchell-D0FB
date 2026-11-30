@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **BenjaminMitchell-D0FB/BenjaminMitchell-D0FB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi there, I'm Benjamin Mitchell! 👋
+
+Welcome to my corner of GitHub! I'm currently exploring what I can build and customize here. 
+
+## About Me
+
+* **Currently into:** Robotics, Networking, Computer Vision, AI
+* **Exploring:** GitHub, etc.
+* **Contact** Reach me via GitHub Discussions or Issues
+
+---
+
+This profile is a work in progress — like everything else here, it gets better as I build more.
